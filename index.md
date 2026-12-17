@@ -1,10 +1,6 @@
-# SwipeClean Privacy Policy (Android, Phase 1 draft)
+# SwipeClean Privacy Policy (Android)
 
-> **Before publishing:** replace the remaining bracketed fields, complete the Google Play Families policy review for the 3+ audience, check this text against the exact Play release build and its SDKs, then publish it at a public URL. This draft is not legal advice.
-
-> **Internal release gate — remove this note from the public policy:** The owner says children aged 3 and older may use SwipeClean. That includes children in the Google Play target audience. Confirm the app and every included SDK meet the Families policy before release; services being switched off in app code may not be enough if their SDKs remain bundled.
-
-**Effective date:** [YYYY-MM-DD]
+**Effective date:** 2026-12-17
 
 **Publisher:** SwipeClean, Pakistan
 
@@ -38,7 +34,7 @@ You can change or revoke photo and video access in Android Settings. You can ask
 
 ## Children
 
-SwipeClean is intended for people aged 3 and older. Children should use the app with a parent or guardian. A parent or guardian should decide whether to grant photo and video access and supervise library review and deletion actions.
+SwipeClean is intended for people aged 1 and older. Children should use the app with a parent or guardian. A parent or guardian should decide whether to grant photo and video access and supervise library review and deletion actions.
 
 ## Security and changes
 
