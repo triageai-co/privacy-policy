@@ -34,7 +34,7 @@ You can change or revoke photo and video access in Android Settings. You can ask
 
 ## Children
 
-SwipeClean is intended for people aged 1 and older. Children should use the app with a parent or guardian. A parent or guardian should decide whether to grant photo and video access and supervise library review and deletion actions.
+SwipeClean is intended for people aged 13 and older and is not directed to children under 13. If you believe a child under 13 has used SwipeClean or sent us information, contact us at info@triageai.co.
 
 ## Security and changes
 
